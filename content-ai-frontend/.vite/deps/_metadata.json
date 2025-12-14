@@ -1,0 +1,34 @@
+{
+  "hash": "54f9c010",
+  "configHash": "430f3856",
+  "lockfileHash": "ff60ba56",
+  "browserHash": "41e506fa",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/.pnpm/react@19.2.3/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "a4b6c5b2",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/.pnpm/react-dom@19.2.3_react@19.2.3/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "82208238",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/.pnpm/react-router-dom@7.10.1_rea_7bbefef7e02a58560fd5ee1262a792e0/node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "612c24a1",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-ZCDWMWIC": {
+      "file": "chunk-ZCDWMWIC.js"
+    },
+    "chunk-PLABOOHL": {
+      "file": "chunk-PLABOOHL.js"
+    }
+  }
+}
